@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Privacy Policy – IST Time (Asia/Kolkata) GPT</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    h1 {
+      color: #1a1a1a;
+    }
+    h2 {
+      margin-top: 2em;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      margin-top: 3em;
+      font-size: 0.9em;
+      color: #666;
+      border-top: 1px solid #ddd;
+      padding-top: 1em;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for “IST Time (Asia/Kolkata) GPT”</h1>
+  <p><strong>Last updated:</strong> 31 Aug 2025</p>
+
+  <p>
+    This GPT fetches the current time for the <em>Asia/Kolkata</em> timezone from a third-party API (<a href="https://timeapi.io" target="_blank">timeapi.io</a>).
+  </p>
+
+  <h2>Data Collection</h2>
+  <ul>
+    <li><strong>No personal data is collected, stored, or shared</strong> by this GPT.</li>
+    <li>No cookies, analytics, or tracking are used.</li>
+    <li>The GPT only sends the fixed query parameter <code>timeZone=Asia/Kolkata</code> to retrieve the current time.</li>
+    <li>Third-party service: <a href="https://timeapi.io" target="_blank">timeapi.io</a> (please refer to their own policies for their service behavior).</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>If you have questions, please contact: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+
+  <footer>
+    © 2025 IST Time GPT – Privacy Policy
+  </footer>
+</body>
+</html>
